@@ -64,7 +64,6 @@ def measure_full_range():
     last = results[-1]
     ratio = last[1] / last[3]
     print("Во сколько раз naive медленнее iter при b=10000:", round(ratio, 2))
-    # count_naive имеет квадратичный рост: при увеличении b в 10 раз время приблизительно увеличивается в 100 раз.
     estimate_100000 = last[1] * 100
     print("Оценка naive при b=100000:", round(estimate_100000, 6), "секунд")
 
